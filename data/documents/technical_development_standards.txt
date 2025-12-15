@@ -1,0 +1,1107 @@
+LEAPFROG TECHNOLOGY INC.
+TECHNICAL DEVELOPMENT STANDARDS AND BEST PRACTICES
+
+Version: 6.2
+Effective Date: January 1, 2024
+Last Updated: December 5, 2023
+Owner: CTO Office (Nirajan Shrestha)
+
+===========================================
+
+PURPOSE AND SCOPE
+
+This document defines technical standards, coding practices, and development workflows for all engineering teams at Leapfrog Technology Inc. These standards ensure code quality, maintainability, security, and consistency across projects.
+
+AUDIENCE: All software engineers, QA engineers, DevOps engineers, and technical leads
+MANDATORY: Compliance required for all projects unless explicitly exempted by CTO
+
+===========================================
+
+TABLE OF CONTENTS
+
+1. Coding Standards by Language
+2. Version Control and Git Workflow
+3. Code Review Guidelines
+4. Testing Standards
+5. Documentation Requirements
+6. Security Best Practices
+7. Performance and Optimization
+8. DevOps and Deployment
+9. Architecture and Design Principles
+10. Tool Stack and Technologies
+
+===========================================
+
+1. CODING STANDARDS BY LANGUAGE
+===========================================
+
+1.1 PYTHON
+-------------------------------------------
+
+STYLE GUIDE: PEP 8 (Python Enhancement Proposal 8)
+
+CODE FORMATTING:
+- Indentation: 4 spaces (no tabs)
+- Line length: Maximum 120 characters (soft limit: 100)
+- Use Black formatter (integrated in pre-commit hooks)
+
+NAMING CONVENTIONS:
+- Variables and functions: snake_case (e.g., user_name, calculate_total)
+- Classes: PascalCase (e.g., UserProfile, DatabaseConnection)
+- Constants: UPPER_SNAKE_CASE (e.g., MAX_RETRY_COUNT, API_TIMEOUT)
+- Private methods/variables: prefix with _ (e.g., _internal_method)
+
+TYPE HINTS:
+- Mandatory for function signatures
+- Example:
+  def calculate_discount(price: float, discount_percent: int) -> float:
+      return price * (1 - discount_percent / 100)
+
+IMPORTS:
+- Order: Standard library → Third-party → Local imports
+- Use absolute imports
+- One import per line
+- Organized by isort tool
+
+DOCSTRINGS:
+- Required for all public functions, classes, and modules
+- Format: Google style or NumPy style
+- Example:
+  def fetch_user_data(user_id: int) -> dict:
+      """
+      Fetches user data from the database.
+      
+      Args:
+          user_id (int): The unique identifier for the user
+          
+      Returns:
+          dict: User data including name, email, and profile info
+          
+      Raises:
+          UserNotFoundException: If user_id does not exist
+      """
+      pass
+
+VIRTUAL ENVIRONMENTS:
+- Use Poetry or Pipenv (preferred: Poetry)
+- requirements.txt generated from Poetry
+- Never commit virtual environment folders
+
+LINTING:
+- Pylint or Flake8 (minimum score: 8.5/10)
+- Run before committing: pylint src/
+
+FRAMEWORKS:
+- Web: Django 4.x, FastAPI 0.10x, Flask 3.x
+- Data: Pandas, NumPy, Scikit-learn
+- Testing: Pytest, unittest
+
+-------------------------------------------
+
+1.2 JAVASCRIPT / TYPESCRIPT
+-------------------------------------------
+
+STYLE GUIDE: Airbnb JavaScript Style Guide
+
+TYPESCRIPT PREFERRED:
+- Use TypeScript for all new projects
+- JavaScript allowed only for legacy maintenance
+
+CODE FORMATTING:
+- Indentation: 2 spaces
+- Line length: Maximum 120 characters
+- Use Prettier formatter
+
+NAMING CONVENTIONS:
+- Variables and functions: camelCase (e.g., userName, calculateTotal)
+- Classes and Components: PascalCase (e.g., UserProfile, HeaderComponent)
+- Constants: UPPER_SNAKE_CASE (e.g., API_ENDPOINT, MAX_RETRIES)
+- Private properties: prefix with _ or # (e.g., _privateMethod, #privateField)
+
+TYPESCRIPT TYPE ANNOTATIONS:
+- Interfaces for object shapes
+- Avoid 'any' type (use 'unknown' if type is truly unknown)
+- Example:
+  interface User {
+    id: number;
+    name: string;
+    email: string;
+    createdAt: Date;
+  }
+  
+  function getUserById(userId: number): Promise<User> {
+    // implementation
+  }
+
+IMPORTS/EXPORTS:
+- Use ES6 modules (import/export)
+- Named exports preferred over default exports
+- Organize imports: External libraries → Internal modules → Types
+
+ASYNC/AWAIT:
+- Preferred over .then() chains
+- Always handle errors with try/catch
+
+COMMENTS:
+- JSDoc for functions and classes
+- Example:
+  /**
+   * Calculates the total price with tax
+   * @param {number} price - Base price
+   * @param {number} taxRate - Tax rate as decimal (e.g., 0.13 for 13%)
+   * @returns {number} Total price including tax
+   */
+  function calculateTotalPrice(price, taxRate) {
+    return price * (1 + taxRate);
+  }
+
+FRAMEWORKS:
+- Frontend: React 18.x, Next.js 14.x, Vue 3.x, Angular 17.x
+- Backend: Node.js (Express, NestJS)
+- Testing: Jest, React Testing Library, Cypress
+
+LINTING:
+- ESLint with TypeScript plugin
+- Strict mode enabled
+- Run: npm run lint
+
+-------------------------------------------
+
+1.3 JAVA
+-------------------------------------------
+
+STYLE GUIDE: Google Java Style Guide
+
+CODE FORMATTING:
+- Indentation: 2 spaces
+- Line length: 120 characters
+- Use Google Java Format tool
+
+NAMING CONVENTIONS:
+- Variables and methods: camelCase (e.g., userName, calculateTotal)
+- Classes: PascalCase (e.g., UserService, PaymentController)
+- Constants: UPPER_SNAKE_CASE (e.g., MAX_RETRY_COUNT)
+- Packages: lowercase (e.g., com.leapfrog.service)
+
+DOCUMENTATION:
+- Javadoc for all public classes and methods
+- Example:
+  /**
+   * Calculates the discount amount
+   * 
+   * @param originalPrice the original price before discount
+   * @param discountPercent the discount percentage (0-100)
+   * @return the discounted price
+   * @throws IllegalArgumentException if discount percent is invalid
+   */
+  public double calculateDiscount(double originalPrice, int discountPercent) {
+    // implementation
+  }
+
+FRAMEWORKS:
+- Spring Boot 3.x (preferred)
+- Hibernate/JPA for ORM
+- Maven or Gradle (preferred: Maven)
+
+BEST PRACTICES:
+- Use Optional<T> instead of null checks
+- Leverage streams for collections
+- Prefer immutability (final variables)
+- Use try-with-resources for AutoCloseable
+
+LINTING:
+- Checkstyle or SonarLint
+- Run: mvn checkstyle:check
+
+-------------------------------------------
+
+1.4 GO (GOLANG)
+-------------------------------------------
+
+STYLE GUIDE: Effective Go + Uber Go Style Guide
+
+CODE FORMATTING:
+- Use gofmt (automatically formats code)
+- Indentation: Tabs (standard Go convention)
+
+NAMING CONVENTIONS:
+- Variables and functions: camelCase (e.g., userName, calculateTotal)
+- Exported (public): Start with uppercase (e.g., UserService, CalculateTotal)
+- Unexported (private): Start with lowercase (e.g., userService, calculateTotal)
+- Acronyms: Keep uppercase (e.g., HTTPServer, URLPath)
+
+ERROR HANDLING:
+- Always check errors explicitly
+- Example:
+  result, err := someFunction()
+  if err != nil {
+      return fmt.Errorf("failed to process: %w", err)
+  }
+
+COMMENTS:
+- Package-level comment for every package
+- Godoc format for functions
+
+FRAMEWORKS:
+- Web: Gin, Echo, Fiber
+- gRPC for microservices
+- GORM for database
+
+BEST PRACTICES:
+- Use context.Context for cancellation
+- Avoid goroutine leaks (always have exit mechanism)
+- Use channels for communication
+
+LINTING:
+- golangci-lint (includes multiple linters)
+- Run: golangci-lint run
+
+-------------------------------------------
+
+1.5 C# / .NET
+-------------------------------------------
+
+STYLE GUIDE: Microsoft C# Coding Conventions
+
+NAMING CONVENTIONS:
+- Classes, Methods, Properties: PascalCase
+- Variables, Parameters: camelCase
+- Private fields: _camelCase (with underscore prefix)
+- Interfaces: IPascalCase (prefix with I)
+
+FRAMEWORKS:
+- .NET Core 8.x / .NET 8
+- ASP.NET Core for web
+- Entity Framework Core for ORM
+
+BEST PRACTICES:
+- Use async/await for I/O operations
+- LINQ for collection operations
+- Dependency injection
+
+LINTING:
+- StyleCop or ReSharper
+
+-------------------------------------------
+
+1.6 CROSS-LANGUAGE STANDARDS
+-------------------------------------------
+
+GENERAL PRINCIPLES:
+1. DRY (Don't Repeat Yourself): Avoid code duplication
+2. KISS (Keep It Simple, Stupid): Simplicity over cleverness
+3. YAGNI (You Aren't Gonna Need It): Don't build for future needs
+4. SOLID principles (especially Single Responsibility)
+5. Meaningful variable and function names
+6. Small, focused functions (< 50 lines ideal)
+7. Consistent error handling
+8. Avoid magic numbers (use named constants)
+
+===========================================
+
+2. VERSION CONTROL AND GIT WORKFLOW
+===========================================
+
+2.1 GIT BRANCHING STRATEGY
+-------------------------------------------
+
+MODEL: GitFlow (with modifications)
+
+BRANCHES:
+
+MAIN BRANCHES:
+- main (or master): Production-ready code
+- develop: Integration branch for features
+
+SUPPORTING BRANCHES:
+- feature/* : New features (e.g., feature/user-authentication)
+- bugfix/* : Bug fixes (e.g., bugfix/login-error)
+- hotfix/* : Urgent production fixes (e.g., hotfix/security-patch)
+- release/* : Release preparation (e.g., release/v2.0.0)
+
+BRANCH NAMING:
+Format: type/short-description
+Examples:
+- feature/payment-integration
+- bugfix/navbar-alignment
+- hotfix/database-connection-leak
+
+PROTECTED BRANCHES:
+- main and develop branches are protected
+- Cannot push directly (must create PR)
+- Require code review approval
+
+-------------------------------------------
+
+2.2 COMMIT MESSAGES
+-------------------------------------------
+
+FORMAT: Conventional Commits
+
+Structure:
+<type>(<scope>): <subject>
+
+<body>
+
+<footer>
+
+TYPES:
+- feat: New feature
+- fix: Bug fix
+- docs: Documentation changes
+- style: Code formatting (no logic change)
+- refactor: Code restructuring (no behavior change)
+- test: Adding or updating tests
+- chore: Build, CI, dependencies
+
+EXAMPLES:
+feat(auth): add JWT authentication
+
+Implemented JWT token generation and validation for user authentication.
+Includes middleware for protected routes.
+
+Closes #123
+
+fix(api): resolve null pointer exception in user endpoint
+
+Added null check before accessing user.profile to prevent crashes
+when profile data is missing.
+
+Fixes #456
+
+RULES:
+- Subject line: Imperative mood ("add" not "added"), max 72 characters
+- Body: Explain what and why (not how)
+- Reference issue numbers in footer
+
+-------------------------------------------
+
+2.3 PULL REQUEST (PR) PROCESS
+-------------------------------------------
+
+CREATING A PR:
+
+1. Update from develop:
+   git checkout develop
+   git pull origin develop
+   git checkout feature/your-feature
+   git merge develop
+
+2. Push branch:
+   git push origin feature/your-feature
+
+3. Create PR on GitHub/GitLab:
+   - Title: Clear, concise description
+   - Description: Use PR template
+   - Link related issues
+   - Add labels (feature, bug, enhancement)
+   - Assign reviewers (minimum 2)
+   - Add to project board
+
+PR DESCRIPTION TEMPLATE:
+
+## Description
+Brief summary of changes
+
+## Type of Change
+- [ ] New feature
+- [ ] Bug fix
+- [ ] Breaking change
+- [ ] Documentation update
+
+## Testing
+- [ ] Unit tests added/updated
+- [ ] Integration tests passed
+- [ ] Manual testing completed
+
+## Checklist
+- [ ] Code follows style guidelines
+- [ ] Self-review completed
+- [ ] Comments added for complex logic
+- [ ] Documentation updated
+- [ ] No new warnings generated
+
+## Screenshots (if applicable)
+[Add screenshots for UI changes]
+
+## Related Issues
+Closes #123
+
+REVIEW PROCESS:
+- Reviewers examine code within 24 hours
+- At least 2 approvals required
+- All comments must be resolved
+- CI/CD checks must pass
+- Squash and merge to develop
+
+-------------------------------------------
+
+2.4 CODE REVIEW CHECKLIST
+-------------------------------------------
+
+REVIEWERS SHOULD CHECK:
+
+FUNCTIONALITY:
+- Does the code work as intended?
+- Are edge cases handled?
+- Is error handling appropriate?
+
+CODE QUALITY:
+- Is code readable and maintainable?
+- Are naming conventions followed?
+- Is code well-organized?
+- Are functions appropriately sized?
+
+TESTING:
+- Are there adequate tests?
+- Do tests cover edge cases?
+- Are tests meaningful?
+
+SECURITY:
+- Are inputs validated?
+- Is sensitive data protected?
+- Are there SQL injection risks?
+- Is authentication/authorization correct?
+
+PERFORMANCE:
+- Are there obvious performance issues?
+- Are database queries optimized?
+- Is caching used appropriately?
+
+DOCUMENTATION:
+- Is code commented appropriately?
+- Is documentation updated?
+
+===========================================
+
+3. TESTING STANDARDS
+===========================================
+
+3.1 TESTING PYRAMID
+-------------------------------------------
+
+STRUCTURE:
+        /\
+       /  \  E2E Tests (10%)
+      /____\
+     /      \  Integration Tests (30%)
+    /________\
+   /          \  Unit Tests (60%)
+  /____________\
+
+UNIT TESTS:
+- Test individual functions/methods
+- Fast execution (< 1 second)
+- Isolated (no external dependencies)
+- Mock external services
+- Coverage target: 80%+
+
+INTEGRATION TESTS:
+- Test interaction between components
+- Test database interactions
+- Test API endpoints
+- Use test databases
+
+E2E TESTS:
+- Test complete user workflows
+- Simulate real user actions
+- UI automation (Selenium, Cypress)
+
+-------------------------------------------
+
+3.2 TESTING REQUIREMENTS
+-------------------------------------------
+
+MINIMUM REQUIREMENTS:
+- All new features: Must have unit tests
+- Critical functionality: Integration tests required
+- User-facing features: E2E tests for main flows
+
+TEST COVERAGE:
+- Overall: Minimum 70%
+- Critical modules: Minimum 90%
+- Utilities: Minimum 80%
+
+TEST NAMING:
+- Descriptive names explaining what is tested
+- Format: test_<function>_<scenario>_<expected_result>
+- Example: test_calculate_discount_with_valid_input_returns_correct_amount
+
+ASSERTIONS:
+- One logical assertion per test (exceptions allowed for related checks)
+- Clear failure messages
+
+-------------------------------------------
+
+3.3 TESTING FRAMEWORKS
+-------------------------------------------
+
+BY LANGUAGE:
+
+PYTHON:
+- Unit: pytest, unittest
+- Mocking: pytest-mock, unittest.mock
+- Coverage: pytest-cov
+
+JAVASCRIPT/TYPESCRIPT:
+- Unit: Jest, Mocha
+- React: React Testing Library
+- E2E: Cypress, Playwright
+
+JAVA:
+- Unit: JUnit 5
+- Mocking: Mockito
+- Integration: Spring Test
+
+GO:
+- Unit: Built-in testing package
+- Mocking: testify, gomock
+
+.NET:
+- Unit: xUnit, NUnit
+- Mocking: Moq
+
+-------------------------------------------
+
+3.4 CONTINUOUS INTEGRATION (CI)
+-------------------------------------------
+
+AUTOMATED TESTING:
+- Run on every commit to PR
+- Run full test suite on merge to develop
+- Block merge if tests fail
+
+CI PIPELINE:
+1. Lint code
+2. Run unit tests
+3. Run integration tests
+4. Generate coverage report
+5. Security scan
+6. Build application
+
+TOOLS:
+- GitHub Actions (preferred)
+- GitLab CI
+- Jenkins
+
+===========================================
+
+4. DOCUMENTATION REQUIREMENTS
+===========================================
+
+4.1 CODE DOCUMENTATION
+-------------------------------------------
+
+INLINE COMMENTS:
+- Explain why, not what (code should be self-explanatory)
+- Comment complex algorithms
+- Explain business logic
+- Document assumptions and limitations
+
+FUNCTION/METHOD DOCUMENTATION:
+- Purpose of the function
+- Parameter descriptions
+- Return value description
+- Exceptions/errors thrown
+- Usage example (for complex functions)
+
+-------------------------------------------
+
+4.2 PROJECT DOCUMENTATION
+-------------------------------------------
+
+REQUIRED FILES:
+
+README.md:
+- Project overview and purpose
+- Prerequisites and dependencies
+- Installation instructions
+- Configuration steps
+- Usage examples
+- Contributing guidelines
+- License information
+
+ARCHITECTURE.md:
+- System architecture diagram
+- Component descriptions
+- Data flow
+- Technology stack
+- Design decisions and rationale
+
+API_DOCUMENTATION.md (for APIs):
+- Endpoint descriptions
+- Request/response examples
+- Authentication details
+- Error codes and messages
+- Rate limiting info
+
+CHANGELOG.md:
+- Version history
+- New features
+- Bug fixes
+- Breaking changes
+- Deprecations
+
+-------------------------------------------
+
+4.3 API DOCUMENTATION
+-------------------------------------------
+
+STANDARDS:
+- OpenAPI/Swagger specification
+- Automatically generated from code annotations
+
+INCLUDE:
+- Endpoint URLs
+- HTTP methods
+- Request parameters (path, query, body)
+- Request examples (JSON)
+- Response codes and meanings
+- Response examples
+- Authentication requirements
+
+TOOLS:
+- Swagger UI
+- Postman collections
+- Redoc
+
+===========================================
+
+5. SECURITY BEST PRACTICES
+===========================================
+
+5.1 AUTHENTICATION AND AUTHORIZATION
+-------------------------------------------
+
+AUTHENTICATION:
+- Never store passwords in plain text (use bcrypt, Argon2)
+- Implement JWT or OAuth 2.0
+- Use HTTPS for all authentication endpoints
+- Implement account lockout after failed attempts
+- Session timeout (30 minutes inactivity)
+
+AUTHORIZATION:
+- Implement RBAC (Role-Based Access Control)
+- Principle of least privilege
+- Validate permissions on every request
+- Never trust client-side authorization
+
+-------------------------------------------
+
+5.2 INPUT VALIDATION
+-------------------------------------------
+
+RULES:
+- Validate all user inputs (client and server side)
+- Use whitelisting (allow known good) over blacklisting
+- Sanitize inputs to prevent injection attacks
+- Validate data types, formats, lengths, ranges
+
+PREVENT:
+- SQL Injection: Use parameterized queries or ORMs
+- XSS (Cross-Site Scripting): Escape output, use CSP headers
+- CSRF (Cross-Site Request Forgery): Use CSRF tokens
+- Command Injection: Avoid system calls with user input
+
+-------------------------------------------
+
+5.3 DATA PROTECTION
+-------------------------------------------
+
+ENCRYPTION:
+- Data at rest: AES-256
+- Data in transit: TLS 1.3
+- Encrypt sensitive fields in database (PII, passwords, tokens)
+
+SENSITIVE DATA:
+- Never log passwords, tokens, or API keys
+- Mask sensitive data in logs (e.g., credit card numbers)
+- Never commit secrets to version control
+
+SECRET MANAGEMENT:
+- Use environment variables
+- Use secret management tools (AWS Secrets Manager, Azure Key Vault, HashiCorp Vault)
+- Rotate secrets regularly
+
+-------------------------------------------
+
+5.4 DEPENDENCY MANAGEMENT
+-------------------------------------------
+
+SECURITY SCANNING:
+- Scan dependencies for vulnerabilities (npm audit, pip-audit, OWASP Dependency-Check)
+- Update dependencies regularly
+- Subscribe to security advisories
+
+BEST PRACTICES:
+- Use exact versions (not ranges)
+- Review dependencies before adding
+- Remove unused dependencies
+- Use private package registry for internal packages
+
+-------------------------------------------
+
+5.5 OWASP TOP 10 COMPLIANCE
+-------------------------------------------
+
+MUST ADDRESS:
+1. Broken Access Control
+2. Cryptographic Failures
+3. Injection
+4. Insecure Design
+5. Security Misconfiguration
+6. Vulnerable and Outdated Components
+7. Identification and Authentication Failures
+8. Software and Data Integrity Failures
+9. Security Logging and Monitoring Failures
+10. Server-Side Request Forgery (SSRF)
+
+SECURITY TRAINING:
+- Annual security awareness training (mandatory)
+- OWASP Top 10 review
+- Secure coding practices
+
+===========================================
+
+6. PERFORMANCE AND OPTIMIZATION
+===========================================
+
+6.1 GENERAL PERFORMANCE GUIDELINES
+-------------------------------------------
+
+DATABASE:
+- Use indexes on frequently queried columns
+- Avoid N+1 query problems
+- Use database connection pooling
+- Limit query results (pagination)
+- Use database query profiling tools
+
+CACHING:
+- Cache expensive computations
+- Cache database queries (Redis, Memcached)
+- Use CDN for static assets
+- Implement HTTP caching headers (ETag, Cache-Control)
+
+API OPTIMIZATION:
+- Compress responses (gzip)
+- Use pagination for large datasets
+- Implement rate limiting
+- Use asynchronous processing for long tasks
+
+FRONTEND:
+- Lazy load images and components
+- Minimize and bundle JavaScript/CSS
+- Use code splitting
+- Optimize images (WebP format)
+- Leverage browser caching
+
+-------------------------------------------
+
+6.2 MONITORING AND PROFILING
+-------------------------------------------
+
+APPLICATION MONITORING:
+- Use APM tools (New Relic, Datadog, AWS CloudWatch)
+- Monitor response times
+- Track error rates
+- Alert on performance degradation
+
+PROFILING:
+- Profile code to identify bottlenecks
+- Measure before optimizing
+- Focus on hot paths (most frequent operations)
+
+===========================================
+
+7. DEVOPS AND DEPLOYMENT
+===========================================
+
+7.1 CI/CD PIPELINE
+-------------------------------------------
+
+CONTINUOUS INTEGRATION:
+1. Code commit triggers build
+2. Run linters and formatters
+3. Run automated tests
+4. Security scanning
+5. Build artifacts
+6. Push to artifact repository
+
+CONTINUOUS DEPLOYMENT:
+1. Deploy to staging environment
+2. Run smoke tests
+3. Manual approval gate (for production)
+4. Deploy to production
+5. Health checks and monitoring
+
+TOOLS:
+- GitHub Actions (preferred)
+- GitLab CI/CD
+- Jenkins
+- AWS CodePipeline
+
+-------------------------------------------
+
+7.2 DEPLOYMENT ENVIRONMENTS
+-------------------------------------------
+
+ENVIRONMENTS:
+
+DEVELOPMENT:
+- Developer local machines
+- Auto-deploy feature branches (optional)
+
+STAGING:
+- Mirror of production
+- Deployed from develop branch
+- Used for testing before production
+
+PRODUCTION:
+- Live environment
+- Deployed from main branch
+- Strict change control
+
+-------------------------------------------
+
+7.3 CONTAINERIZATION
+-------------------------------------------
+
+DOCKER:
+- All applications must be containerized
+- Use official base images
+- Multi-stage builds to reduce image size
+- Don't run as root user
+- Use .dockerignore
+
+KUBERNETES:
+- Orchestration for microservices
+- Use Helm charts for deployment
+- Implement health checks (liveness, readiness)
+- Resource limits (CPU, memory)
+
+-------------------------------------------
+
+7.4 INFRASTRUCTURE AS CODE (IaC)
+-------------------------------------------
+
+TOOLS:
+- Terraform (preferred for cloud infrastructure)
+- AWS CloudFormation
+- Ansible (configuration management)
+
+PRINCIPLES:
+- Version control all infrastructure code
+- Use modules for reusability
+- Document infrastructure architecture
+- Test infrastructure changes in staging first
+
+===========================================
+
+8. ARCHITECTURE AND DESIGN PRINCIPLES
+===========================================
+
+8.1 DESIGN PATTERNS
+-------------------------------------------
+
+COMMON PATTERNS:
+- MVC (Model-View-Controller) for web apps
+- Repository pattern for data access
+- Factory pattern for object creation
+- Observer pattern for event handling
+- Singleton (use sparingly)
+
+MICROSERVICES:
+- Domain-driven design
+- API Gateway pattern
+- Service discovery
+- Circuit breaker pattern (resilience)
+
+-------------------------------------------
+
+8.2 API DESIGN
+-------------------------------------------
+
+RESTful APIs:
+- Use proper HTTP methods (GET, POST, PUT, DELETE, PATCH)
+- Resource-based URLs (e.g., /users/123)
+- Use plural nouns (e.g., /users not /user)
+- Versioning (e.g., /api/v1/users)
+- Consistent error responses
+- Pagination, filtering, sorting support
+
+GraphQL APIs:
+- Define clear schema
+- Implement DataLoader for batching
+- Proper error handling
+- Query depth limiting
+
+-------------------------------------------
+
+8.3 DATABASE DESIGN
+-------------------------------------------
+
+PRINCIPLES:
+- Normalization (3NF minimum)
+- Use appropriate data types
+- Define foreign key constraints
+- Index strategy (not over-indexing)
+- Use transactions for consistency
+
+NAMING:
+- Tables: plural (e.g., users, products)
+- Columns: snake_case (e.g., created_at, user_id)
+- Primary keys: id (or <table>_id)
+- Foreign keys: <referenced_table>_id
+
+===========================================
+
+9. TOOL STACK AND TECHNOLOGIES
+===========================================
+
+9.1 APPROVED TECHNOLOGIES
+-------------------------------------------
+
+LANGUAGES:
+- Python 3.10+
+- JavaScript/TypeScript (Node 18+)
+- Java 17+
+- Go 1.21+
+- C# (.NET 8)
+
+FRONTEND:
+- React 18.x
+- Next.js 14.x
+- Vue 3.x
+- Angular 17.x
+- HTML5, CSS3, Tailwind CSS
+
+BACKEND:
+- Node.js (Express, NestJS)
+- Python (Django, FastAPI, Flask)
+- Java (Spring Boot)
+- Go (Gin, Echo)
+- .NET Core
+
+DATABASES:
+- PostgreSQL (preferred for relational)
+- MySQL
+- MongoDB (document store)
+- Redis (caching, queue)
+- Elasticsearch (search)
+
+CLOUD:
+- AWS (primary)
+- Google Cloud Platform
+- Microsoft Azure
+
+DEVOPS:
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- Jenkins
+
+MONITORING:
+- Datadog
+- New Relic
+- AWS CloudWatch
+- Sentry (error tracking)
+
+-------------------------------------------
+
+9.2 TECHNOLOGY SELECTION PROCESS
+-------------------------------------------
+
+NEW TECHNOLOGY ADOPTION:
+1. Team member proposes technology (RFC document)
+2. Technical evaluation (POC if needed)
+3. Discussion in Tech Council meeting
+4. CTO approval
+5. Documentation and training
+
+CRITERIA:
+- Solves specific problem
+- Active community and support
+- Long-term viability
+- Team expertise or learning curve
+- Cost (licensing, infrastructure)
+- Security and compliance
+
+===========================================
+
+APPENDIX A: CODE REVIEW CHECKLIST
+===========================================
+
+FUNCTIONALITY:
+☐ Code works as described
+☐ Edge cases handled
+☐ Error scenarios covered
+☐ Business logic correct
+
+CODE QUALITY:
+☐ Naming conventions followed
+☐ Code is readable
+☐ Functions are focused (single responsibility)
+☐ No code duplication
+☐ No magic numbers (use constants)
+
+TESTING:
+☐ Unit tests included
+☐ Tests are meaningful
+☐ Coverage meets requirements
+☐ Tests pass
+
+SECURITY:
+☐ Input validation present
+☐ No sensitive data exposed
+☐ Authentication/authorization correct
+☐ No SQL injection vulnerabilities
+
+PERFORMANCE:
+☐ No obvious performance issues
+☐ Database queries optimized
+☐ Appropriate use of caching
+
+DOCUMENTATION:
+☐ Code comments for complex logic
+☐ Function documentation present
+☐ README updated (if needed)
+
+===========================================
+
+APPENDIX B: COMMON MISTAKES TO AVOID
+===========================================
+
+1. Committing secrets (API keys, passwords)
+2. Not handling errors properly (swallowing exceptions)
+3. Not validating user inputs
+4. Over-engineering solutions
+5. Not writing tests
+6. Ignoring linter warnings
+7. Committing directly to main/develop
+8. Not updating documentation
+9. Large, unfocused functions
+10. Not using version control properly
+
+===========================================
+
+DOCUMENT MAINTENANCE
+
+This document is reviewed quarterly by the CTO office and updated as needed.
+
+OWNER: CTO (Nirajan Shrestha)
+CONTACT: cto@leapfrogtechnology.com
+
+LAST REVIEWED: December 5, 2023
+NEXT REVIEW: March 1, 2024
+
+CONTRIBUTORS: Engineering Leadership Team, Senior Engineers
+
+For questions or suggestions, contact:
+- Engineering Team Lead: Suresh Maharjan
+- VP Engineering: Suresh Maharjan
+- CTO: Nirajan Shrestha
+
+---
+Document Classification: Internal Use Only
+All engineering staff must read and follow these standards

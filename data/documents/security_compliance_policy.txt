@@ -1,0 +1,639 @@
+LEAPFROG TECHNOLOGY INC.
+SECURITY AND COMPLIANCE POLICY
+
+Document Version: 2.1
+Effective Date: January 1, 2024
+Last Review: December 15, 2024
+Next Review: December 15, 2025
+
+===========================================
+
+TABLE OF CONTENTS
+===========================================
+1. Information Security Policy
+2. Data Classification
+3. Access Control
+4. Network Security
+5. Physical Security
+6. Incident Response
+7. Compliance Requirements
+8. Employee Responsibilities
+9. Vendor Security
+10. Audit and Monitoring
+
+===========================================
+
+1. INFORMATION SECURITY POLICY
+===========================================
+
+1.1 PURPOSE
+This policy establishes security standards for Leapfrog Technology Inc. 
+to protect company and client data, systems, and intellectual property.
+
+1.2 SCOPE
+Applies to:
+- All 520+ employees (permanent, contract, intern)
+- Vendors and third-party partners
+- All systems, networks, and data
+- All office locations (Kathmandu, Pokhara, Butwal)
+- Remote work environments
+
+1.3 POLICY OWNER
+Chief Information Security Officer (CISO): Prakash Gautam
+Contact: security@leapfrogtechnology.com
+Phone: +977-1-4444000 ext. 150
+
+===========================================
+
+2. DATA CLASSIFICATION
+===========================================
+
+2.1 PUBLIC DATA
+Examples: Marketing materials, job postings, public website content
+Handling: No restrictions
+
+2.2 INTERNAL DATA
+Examples: Internal emails, meeting notes, process documents
+Handling: 
+- Share only with employees
+- Do not post on public forums
+- Use company email/Slack only
+
+2.3 CONFIDENTIAL DATA
+Examples: 
+- Client contracts and proposals
+- Financial reports (revenue, budgets)
+- Employee personal data (salary, performance reviews)
+- Source code for client projects
+- Business strategies and roadmaps
+
+Handling:
+- Need-to-know basis only
+- Encrypted storage mandatory
+- Secure file sharing (OneDrive/Google Drive with permissions)
+- No personal email/USB drives
+- Watermark documents
+
+2.4 RESTRICTED DATA
+Examples:
+- Client production database credentials
+- AWS/GCP/Azure root account keys
+- Banking information
+- Legal documents (litigation, contracts)
+- Security vulnerabilities
+
+Handling:
+- CISO approval required for access
+- Multi-factor authentication mandatory
+- Encrypted with AES-256
+- Access logged and audited
+- Annual access review
+- No screenshot/printing without approval
+
+===========================================
+
+3. ACCESS CONTROL
+===========================================
+
+3.1 USER ACCOUNTS
+
+PASSWORD REQUIREMENTS:
+- Minimum 12 characters
+- At least 1 uppercase, 1 lowercase, 1 number, 1 special character
+- Cannot contain name, username, or "leapfrog"
+- Change every 90 days
+- Cannot reuse last 5 passwords
+- Account locks after 5 failed attempts
+
+MULTI-FACTOR AUTHENTICATION (MFA):
+Mandatory for:
+- Email (Microsoft 365)
+- GitHub/GitLab
+- AWS/Cloud consoles
+- VPN access
+- JIRA/Confluence admin
+- SSH to production servers
+
+Approved MFA methods:
+1. Microsoft Authenticator (preferred)
+2. Google Authenticator
+3. Hardware keys (YubiKey) - for admins
+4. SMS (only as backup)
+
+3.2 ROLE-BASED ACCESS
+
+ACCESS LEVELS:
+Level 1 - Employee: Email, Slack, JIRA, Confluence, GitHub (assigned repos)
+Level 2 - Developer: + AWS dev/staging, databases (non-prod), deployment tools
+Level 3 - Senior/Lead: + Production read access, client communication channels
+Level 4 - Manager: + Production write access, team resource management
+Level 5 - Admin: + Full system access, security configurations
+
+ACCESS REQUEST PROCESS:
+1. Submit request via IT portal (https://it.leapfrogtechnology.com)
+2. Manager approval (within 24 hours)
+3. Security team review (for Level 4-5)
+4. Provisioning (within 48 hours)
+5. Confirmation email with access details
+
+ACCESS REVOCATION:
+- Immediate on termination/resignation (within 2 hours)
+- Quarterly access review for all privileged accounts
+- Remove access after 30 days of non-use
+
+3.3 SHARED ACCOUNTS
+PROHIBITED. No exceptions.
+Use service accounts with individual SSH keys for automation.
+
+===========================================
+
+4. NETWORK SECURITY
+===========================================
+
+4.1 VPN USAGE
+
+MANDATORY FOR:
+- Remote work (accessing company resources)
+- Public Wi-Fi (cafes, airports, hotels)
+- Personal internet at home
+
+VPN SOFTWARE: Cisco AnyConnect
+VPN Server: vpn.leapfrogtechnology.com
+Split tunneling: DISABLED (all traffic through VPN)
+
+CONNECTION GUIDELINES:
+- Connect VPN before starting work
+- Stay connected during work hours
+- Disconnect when not working
+- Report connection issues immediately
+
+4.2 WIFI SECURITY
+
+OFFICE WIFI NETWORKS:
+Corporate: Leapfrog-Corporate (802.1X authentication, WPA3)
+- For employees only
+- Auto-connect after first setup
+- No password sharing
+
+Guest: Leapfrog-Guest (WPA2, password changes weekly)
+- For visitors and personal devices
+- No access to internal systems
+- Internet only
+
+HOME WIFI REQUIREMENTS:
+- WPA2 or WPA3 encryption
+- Strong password (not default)
+- Change default router admin password
+- Disable WPS
+- Enable router firewall
+
+4.3 FIREWALL RULES
+
+ALLOWED OUTBOUND:
+- HTTPS (443) - Web browsing
+- SSH (22) - Git, servers
+- RDP (3389) - Windows servers
+- Custom ports (approved by IT)
+
+BLOCKED OUTBOUND:
+- Torrent protocols
+- P2P file sharing
+- Cryptocurrency mining
+- Suspicious domains (blacklist)
+
+INBOUND:
+- All blocked by default
+- Exceptions via security team approval
+
+4.4 INTRUSION DETECTION
+
+SYSTEMS IN PLACE:
+- Network IDS/IPS: Snort + Suricata
+- Endpoint protection: CrowdStrike Falcon
+- Web application firewall (WAF): Cloudflare
+- DDoS protection: Cloudflare + AWS Shield
+
+ALERTING:
+- Security team notified immediately
+- Automated IP blocking for attacks
+- Incident logged in security portal
+
+===========================================
+
+5. PHYSICAL SECURITY
+===========================================
+
+5.1 OFFICE ACCESS
+
+KATHMANDU OFFICE (Head Office):
+- Entry via access card (RFID badge)
+- Security guard at entrance (24/7)
+- Visitor log mandatory
+- Visitors escorted at all times
+- CCTV in common areas (not restrooms/prayer room)
+
+ACCESS CARD RULES:
+- Do not share or lend
+- Report lost card within 1 hour
+- Replacement fee: NPR 1,000
+- Deactivated immediately if lost
+
+VISITOR POLICY:
+- Prior approval via email (to security@leapfrogtechnology.com)
+- Valid ID required
+- Visitor badge issued
+- Host responsible for visitor
+- No access to restricted areas (server room, finance)
+
+5.2 CLEAN DESK POLICY
+
+MANDATORY:
+- Lock laptop when away (Windows+L / Cmd+Ctrl+Q)
+- No confidential documents on desk overnight
+- Shred sensitive printouts (shredder on each floor)
+- No passwords on sticky notes
+- Log out of systems at end of day
+
+5.3 EQUIPMENT SECURITY
+
+LAPTOPS:
+- Full disk encryption mandatory (FileVault/BitLocker)
+- Cable lock provided (use in office)
+- Never leave unattended in public
+- Report theft immediately (police + IT team)
+
+MOBILE DEVICES:
+- MDM enrollment required for company email
+- 6-digit PIN minimum
+- Biometric authentication enabled
+- Remote wipe capability
+- Lost phone: Report within 2 hours
+
+DATA STORAGE:
+- Use company-approved cloud (OneDrive, Google Drive)
+- No personal USB drives for work data
+- External hard drives: IT-approved, encrypted only
+- No storing client data on personal devices
+
+===========================================
+
+6. INCIDENT RESPONSE
+===========================================
+
+6.1 SECURITY INCIDENTS
+
+EXAMPLES:
+- Malware/virus infection
+- Phishing email clicked
+- Suspicious account activity
+- Unauthorized access attempt
+- Lost laptop/phone
+- Data leak
+- Ransomware
+
+REPORTING:
+Email: security@leapfrogtechnology.com
+Phone: +977-1-4444000 ext. 150 (Security team)
+Slack: #security-incidents (urgent)
+
+RESPONSE TIME:
+- Critical (data breach, ransomware): Immediate
+- High (malware, unauthorized access): 1 hour
+- Medium (suspicious activity): 4 hours
+- Low (policy violation): 24 hours
+
+6.2 INCIDENT RESPONSE TEAM
+
+MEMBERS:
+- Prakash Gautam (CISO) - Incident Commander
+- Bikash Thapa (IT Manager) - Technical Lead
+- Ramesh Shrestha (HR Manager) - Employee Relations
+- Legal Counsel - Compliance
+- Communications Team - External messaging
+
+PROCEDURES:
+1. Detection and reporting
+2. Containment (isolate affected systems)
+3. Investigation (forensics, log analysis)
+4. Eradication (remove malware, fix vulnerabilities)
+5. Recovery (restore from backups, verify integrity)
+6. Post-incident review (lessons learned)
+
+6.3 DATA BREACH RESPONSE
+
+IF CLIENT DATA COMPROMISED:
+- Notify client within 6 hours
+- Notify regulatory authorities within 72 hours (GDPR)
+- Document breach details
+- Offer credit monitoring (if PII exposed)
+- Public disclosure (if required by law)
+
+PENALTIES FOR BREACH:
+- Employee negligence: Disciplinary action up to termination
+- Intentional breach: Legal action, police report
+
+===========================================
+
+7. COMPLIANCE REQUIREMENTS
+===========================================
+
+7.1 REGULATORY COMPLIANCE
+
+ISO 27001: Information Security Management
+- Certified since 2018
+- Annual surveillance audit
+- Recertification every 3 years
+
+SOC 2 Type II: Trust Services
+- Annual audit for US/EU clients
+- Security, availability, confidentiality criteria
+- Report available to clients under NDA
+
+GDPR (General Data Protection Regulation):
+- Applies to EU client data
+- Data protection by design
+- Privacy impact assessments
+- Data subject rights (access, deletion, portability)
+- Breach notification within 72 hours
+
+PCI DSS (Payment Card Industry):
+- For fintech projects handling card data
+- Quarterly vulnerability scans
+- Annual penetration testing
+- Encrypted cardholder data
+
+7.2 CLIENT SECURITY REQUIREMENTS
+
+CONTRACTUAL OBLIGATIONS:
+- Sign client NDA before project start
+- Follow client-specific security policies
+- Use client-approved tools only
+- Data residency compliance (store in specified regions)
+- Right-to-audit clause (client can audit us)
+
+COMMON REQUIREMENTS:
+- Background checks for team members
+- Dedicated project environment (isolated VPC)
+- Encrypted data in transit and at rest
+- Regular security assessments
+- Incident notification within 24 hours
+
+7.3 AUDIT AND ASSESSMENTS
+
+INTERNAL AUDITS:
+- Quarterly: Access control review
+- Monthly: Log analysis, security configuration
+- Weekly: Vulnerability scans (automated)
+
+EXTERNAL AUDITS:
+- Annual: ISO 27001, SOC 2
+- Bi-annual: Penetration testing (ethical hackers)
+- Quarterly: PCI DSS scans (for applicable projects)
+
+AUDIT COOPERATION:
+- Provide requested documentation within 48 hours
+- Make personnel available for interviews
+- Implement findings within agreed timelines
+- Document corrective actions
+
+===========================================
+
+8. EMPLOYEE RESPONSIBILITIES
+===========================================
+
+8.1 SECURITY AWARENESS
+
+TRAINING REQUIREMENTS:
+- New hire: Security awareness within first week
+- Annual: Refresher training for all employees
+- Phishing simulations: Monthly (unannounced)
+- Role-specific: Developers (secure coding), Admins (hardening)
+
+TRAINING TOPICS:
+- Password security
+- Phishing and social engineering
+- Data classification and handling
+- Incident reporting
+- Physical security
+- Remote work security
+
+PHISHING SIMULATIONS:
+- Conducted monthly by security team
+- Failure rate target: < 5%
+- Employees who click: Mandatory remedial training
+- No penalties, educational purpose only
+
+8.2 SECURE DEVELOPMENT
+
+SECURE CODING PRACTICES:
+- Input validation (prevent SQL injection, XSS)
+- Parameterized queries (no string concatenation)
+- Output encoding
+- Authentication and authorization checks
+- Error handling (no sensitive info in errors)
+- Logging (audit trails, no passwords in logs)
+
+CODE REVIEW:
+- Mandatory for all code changes
+- Security review for critical changes
+- Automated scanning (SonarQube, Snyk)
+- Dependency vulnerability checks
+
+SECRETS MANAGEMENT:
+- No hardcoded credentials in code
+- Use environment variables or secret managers (AWS Secrets Manager, HashiCorp Vault)
+- Rotate secrets every 90 days
+- GitHub secret scanning enabled
+
+8.3 ACCEPTABLE USE POLICY
+
+ALLOWED:
+- Work-related internet usage
+- Personal use during breaks (reasonable)
+- Streaming music (low bandwidth)
+
+PROHIBITED:
+- Pirated software or media
+- Adult content
+- Gambling sites
+- Hate speech or harassment
+- Illegal activities
+- Cryptocurrency mining
+- Excessive personal use affecting work
+
+MONITORING:
+- Company reserves right to monitor systems
+- No expectation of privacy on company devices
+- Logs retained for 90 days
+- Reviewed only for investigations
+
+===========================================
+
+9. VENDOR SECURITY
+===========================================
+
+9.1 VENDOR DUE DILIGENCE
+
+BEFORE ENGAGEMENT:
+- Security questionnaire completion
+- SOC 2 or ISO 27001 certificate review
+- Data processing agreement (DPA) signing
+- Background check of key personnel
+- Insurance verification (cyber liability)
+
+APPROVED VENDORS (Examples):
+- Cloud: AWS, Google Cloud, Microsoft Azure
+- Email: Microsoft 365
+- Source Control: GitHub, GitLab
+- Monitoring: New Relic, Datadog
+- Communication: Slack, Zoom
+
+NEW VENDOR APPROVAL:
+1. Submit request with business justification
+2. Security team assessment (5-10 days)
+3. Contract review (legal + security)
+4. Executive approval (for > $10,000/year)
+5. Onboarding and access provisioning
+
+9.2 VENDOR ACCESS
+
+ACCESS PRINCIPLES:
+- Least privilege (minimum needed to perform service)
+- Time-limited (expire after contract ends)
+- Monitored (log all vendor activities)
+- VPN or dedicated connection (no direct internet access)
+
+VENDOR RESPONSIBILITIES:
+- Follow Leapfrog security policies
+- Report incidents within 4 hours
+- No subcontracting without approval
+- Return/destroy data at contract end
+- Annual security attestation
+
+===========================================
+
+10. AUDIT AND MONITORING
+===========================================
+
+10.1 LOGGING
+
+SYSTEMS LOGGED:
+- Authentication attempts (success/failure)
+- Privileged access (root, admin)
+- Data access (databases, file servers)
+- Network traffic (firewall logs)
+- Application events (errors, transactions)
+
+LOG RETENTION:
+- Security logs: 1 year
+- Audit logs: 3 years (ISO/SOC 2 requirement)
+- System logs: 90 days
+- Backup logs: Lifetime of backup
+
+LOG PROTECTION:
+- Stored in centralized SIEM (Splunk)
+- Access restricted to security team
+- Tamper-proof (write-once, read-many)
+- Encrypted in transit and at rest
+
+10.2 MONITORING AND ALERTING
+
+24/7 MONITORING:
+- Security Operations Center (SOC) - outsourced to partner
+- Automated alerts for suspicious activity
+- Escalation to on-call engineer (5 min response)
+
+KEY METRICS:
+- Failed login attempts (threshold: 5 in 10 minutes)
+- Privilege escalation attempts
+- Large data downloads (> 10 GB)
+- Off-hours access to production
+- Geographic anomalies (login from unusual country)
+
+INCIDENT ESCALATION:
+Level 1: Security analyst handles
+Level 2: Escalate to security manager
+Level 3: Escalate to CISO
+Level 4: Escalate to executive team + legal
+
+10.3 VULNERABILITY MANAGEMENT
+
+SCANNING FREQUENCY:
+- Automated scans: Weekly
+- Manual penetration testing: Bi-annual
+- Web application scans: Monthly (for public-facing apps)
+
+REMEDIATION TIMELINES:
+- Critical: 24 hours
+- High: 7 days
+- Medium: 30 days
+- Low: 90 days or next release
+
+PATCH MANAGEMENT:
+- Operating systems: Monthly (Windows Patch Tuesday + 1 week)
+- Applications: Within 30 days of release
+- Critical security patches: Within 7 days
+- Emergency patches: Within 24 hours
+
+===========================================
+
+POLICY VIOLATIONS
+===========================================
+
+CONSEQUENCES:
+
+Minor Violations (e.g., weak password, VPN not used):
+- First offense: Verbal warning
+- Second offense: Written warning + remedial training
+- Third offense: Suspension (1-3 days unpaid)
+
+Major Violations (e.g., data leak, malware infection due to negligence):
+- First offense: Written warning + performance improvement plan
+- Second offense: Suspension (5-10 days unpaid)
+- Third offense: Termination
+
+Serious Violations (e.g., intentional data theft, sabotage):
+- Immediate termination
+- Legal action (civil + criminal)
+- Report to authorities
+
+===========================================
+
+POLICY ACKNOWLEDGMENT
+===========================================
+
+All employees must:
+- Read and understand this policy
+- Sign acknowledgment form (HR portal)
+- Complete security awareness training
+- Acknowledge annually (during performance review)
+
+Non-acknowledgment: Cannot access company systems
+
+===========================================
+
+POLICY UPDATES
+===========================================
+
+Reviewed: Annually or after major incidents
+Updated: As needed for new threats/regulations
+Communication: Email + Slack announcement
+Training: Updated training within 30 days of changes
+
+Questions or clarifications:
+Contact: security@leapfrogtechnology.com
+CISO: Prakash Gautam, +977-1-4444000 ext. 150
+
+===========================================
+
+APPROVED BY:
+Santosh Dawadi, CEO
+Prakash Gautam, CISO
+Ramesh Shrestha, HR Manager
+
+Date: January 1, 2024
+Next Review: December 15, 2025
+
+---
+Document Classification: INTERNAL
+Distribution: All Employees

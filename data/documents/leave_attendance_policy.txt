@@ -1,0 +1,811 @@
+LEAPFROG TECHNOLOGY INC.
+LEAVE AND ATTENDANCE POLICY
+
+Document Version: 4.1
+Effective Date: January 1, 2024
+Applicable To: All Employees
+Last Updated: November 30, 2023
+
+===========================================
+
+TABLE OF CONTENTS
+
+1. Purpose and Scope
+2. Attendance Policy
+3. Leave Types and Entitlements
+4. Leave Application Process
+5. Leave Approval Guidelines
+6. Attendance Tracking
+7. Policy Violations and Consequences
+8. Special Provisions
+
+===========================================
+
+1. PURPOSE AND SCOPE
+===========================================
+
+This policy establishes guidelines for employee attendance and leave management at Leapfrog Technology Inc. It applies to all full-time employees across all departments and locations.
+
+OBJECTIVES:
+- Maintain operational efficiency
+- Ensure fair and consistent leave practices
+- Support work-life balance
+- Comply with Nepal Labour Act 2074
+
+POLICY OWNER: Human Resources Department
+APPROVAL AUTHORITY: CHRO (Anjali Sharma)
+
+===========================================
+
+2. ATTENDANCE POLICY
+===========================================
+
+2.1 WORKING HOURS
+-------------------------------------------
+
+STANDARD WORK WEEK:
+- Monday to Friday: 5 working days
+- Saturday and Sunday: Weekly offs
+- Total hours: 40 hours per week (8 hours per day)
+
+FLEXIBLE WORKING HOURS:
+- Core Hours (must be present): 10:00 AM to 4:00 PM
+- Flexible Entry Window: 8:00 AM to 10:00 AM
+- Flexible Exit Window: 4:00 PM to 7:00 PM
+- Lunch Break: 30 minutes to 1 hour (not counted in 8 hours)
+
+EXAMPLE SCHEDULES:
+Option 1: 8:00 AM - 4:30 PM (with 30-min lunch)
+Option 2: 9:00 AM - 5:30 PM (with 30-min lunch)
+Option 3: 10:00 AM - 6:30 PM (with 30-min lunch)
+
+NOTE: Employees must maintain consistent schedule and inform manager of their chosen timing.
+
+2.2 ATTENDANCE MARKING
+-------------------------------------------
+
+BIOMETRIC SYSTEM:
+- All employees must punch in/out using biometric device
+- Located at: Main entrance (Ground floor)
+- Morning punch: Within 15 minutes of arrival
+- Evening punch: Before leaving office
+
+REMOTE WORK ATTENDANCE:
+- Log in to attendance portal: attendance.leapfrogtechnology.com
+- Mark "Work From Home" status
+- Must log in before 10:00 AM
+- Must log out after completing 8 hours
+
+FORGOTTEN PUNCH:
+- Regularization request must be submitted within 24 hours
+- Manager approval required
+- Maximum 3 regularizations per month allowed
+- Repeated violations may result in leave deduction
+
+2.3 LATE ARRIVAL
+-------------------------------------------
+
+GRACE PERIOD: 15 minutes beyond chosen start time
+
+LATE ARRIVAL POLICY:
+- 16-30 minutes late: Warning (after 3 occurrences in a month)
+- 31-60 minutes late: 0.25 day leave deduction
+- 61-120 minutes late: 0.5 day leave deduction
+- More than 2 hours late: 1 day leave deduction
+
+LATE ARRIVAL TRACKING:
+- Resets every month
+- Managers receive monthly late arrival reports
+- HR intervenes after 5+ late arrivals in a month
+
+EXCEPTIONS:
+- Traffic jams (with proof/photo)
+- Medical emergencies
+- Vehicle breakdown
+- Natural calamities
+
+2.4 EARLY DEPARTURE
+-------------------------------------------
+
+POLICY:
+- Must complete minimum 8 hours of work
+- Early departure requires manager approval
+- Less than 8 hours = partial leave deduction
+
+CALCULATION:
+- Left 1 hour early = 0.125 day leave deduction
+- Left 2 hours early = 0.25 day leave deduction
+- Left 4 hours early = 0.5 day leave deduction
+
+ADVANCE APPROVAL:
+- Inform manager at least 2 hours in advance
+- Can be adjusted by coming early or staying late same week
+
+2.5 UNAUTHORIZED ABSENCE
+-------------------------------------------
+
+DEFINITION: Absence without prior approval or intimation
+
+CONSEQUENCES:
+- First instance: Written warning + 1 day leave deduction
+- Second instance (within 6 months): Written warning + 2 days leave deduction + salary deduction
+- Third instance: Termination proceedings
+
+CONTINUOUS ABSENCE (without intimation):
+- 3 consecutive days: Salary hold + show cause notice
+- 5 consecutive days: Termination for job abandonment
+- 7+ consecutive days: Termination + police report (if uncontactable)
+
+MEDICAL EMERGENCY:
+- Employee or immediate family member must inform HR within 24 hours
+- Medical certificate required upon return
+- Will be treated as sick leave (not unauthorized)
+
+===========================================
+
+3. LEAVE TYPES AND ENTITLEMENTS
+===========================================
+
+3.1 ANNUAL LEAVE (VACATION LEAVE)
+-------------------------------------------
+
+ENTITLEMENT: 18 working days per calendar year
+
+ACCRUAL:
+- 1.5 days per month
+- Starts accruing from date of joining
+- Available after completion of probation period (3 months)
+
+USAGE RULES:
+- Minimum: Half-day increments
+- Maximum continuous: 15 days (without CEO approval)
+- Must apply 5 working days in advance for 3+ consecutive days
+- Must apply 10 working days in advance for 7+ consecutive days
+
+CARRY FORWARD:
+- Maximum 10 days can be carried to next year
+- Must be used by March 31st of following year
+- Unused carried leave lapses after March 31st
+
+ENCASHMENT:
+- Unused leave above 10 days can be encashed at year-end
+- Paid at basic salary rate
+- Processed in December salary
+
+SANDWICH RULE:
+- Holiday/weekend between leave days = counted as leave
+- Example: Leave on Friday + Weekend + Leave on Monday = 4 days total leave (Fri, Sat, Sun, Mon)
+- Exception: If only 1 working day between leaves and employee works that day
+
+CLUBBING:
+- Annual leave can be clubbed with casual leave
+- Annual leave can be clubbed with festivals for extended vacation
+
+PRO-RATA CALCULATION:
+- For employees joining mid-year: (Months worked / 12) × 18 days
+- Example: Joined in July = (6/12) × 18 = 9 days
+
+3.2 SICK LEAVE
+-------------------------------------------
+
+ENTITLEMENT: 12 working days per calendar year
+
+USAGE RULES:
+- Can be taken without prior notice (inform manager same day by 10 AM)
+- Medical certificate required for 3+ consecutive days
+- Medical certificate from registered doctor/hospital only
+
+MEDICAL CERTIFICATE REQUIREMENTS:
+- Doctor's name, signature, and registration number
+- Hospital/clinic stamp
+- Date of examination
+- Diagnosis and treatment recommended
+- Fitness to resume work statement
+
+VERIFICATION:
+- HR may verify medical certificates
+- HR may request second opinion for extended sick leave
+- False medical certificate = grounds for termination
+
+NO CARRY FORWARD:
+- Sick leave does not carry forward to next year
+- Sick leave cannot be encashed
+- Resets to 12 days on January 1st
+
+EXTENDED MEDICAL LEAVE:
+- Beyond 12 days: Requires Medical Board certificate
+- Company may grant additional paid sick leave (discretionary)
+- Can use annual leave for extended illness
+- Unpaid leave for serious medical conditions (case-by-case basis)
+
+CHRONIC ILLNESS:
+- Employees with chronic conditions (diabetes, asthma, etc.)
+- Can apply for special consideration
+- May be granted additional sick leave quota
+- Requires medical documentation
+
+3.3 CASUAL LEAVE
+-------------------------------------------
+
+ENTITLEMENT: 7 working days per calendar year
+
+PURPOSE: Short-notice personal matters
+- Family emergencies
+- Personal errands (bank, government offices)
+- Family functions (small events)
+- Vehicle/house repairs
+- Any urgent personal matter
+
+USAGE RULES:
+- No prior approval needed (inform manager same day)
+- Must inform by 10:00 AM (or as soon as possible)
+- Can be taken in half-day increments
+- Maximum 2 consecutive days
+
+NO CARRY FORWARD: Resets on January 1st
+NO ENCASHMENT: Cannot be encashed
+
+RESTRICTIONS:
+- Cannot be clubbed before/after weekly offs (to prevent long weekends)
+- Exception: Genuine emergencies (manager discretion)
+
+3.4 FESTIVAL HOLIDAYS (PUBLIC HOLIDAYS)
+-------------------------------------------
+
+TOTAL: 15 days per year (as per Nepal government calendar)
+
+FIXED HOLIDAYS 2024:
+1. Maghe Sankranti: January 15
+2. Sonam Lhosar: February 10
+3. Mahashivaratri: March 8
+4. International Women's Day: March 8 (for female employees)
+5. Holi: March 25
+6. Ghode Jatra: April 9
+7. Nepali New Year: April 14
+8. Buddha Jayanti: May 23
+9. Republic Day: May 29
+10. Eid al-Fitr: TBD (as per lunar calendar)
+11. Janai Purnima: August 19
+12. Teej: September 6 (for female employees)
+13. Constitution Day: September 20
+14. Dashain: October 10-14 (5 days)
+15. Tihar: October 31 - November 1 (2 days)
+16. Chhath: November 7
+
+POLICY:
+- If festival falls on Saturday/Sunday, next working day is holiday
+- Company announces holiday calendar in January each year
+- Employees working on holidays: 2x salary (prior approval needed)
+
+RELIGIOUS SUBSTITUTION:
+- Employees of different religions can substitute equivalent holidays
+- Must submit request 2 weeks in advance to HR
+- Example: Muslim employees can take Eid days instead of Dashain days
+
+3.5 MATERNITY LEAVE
+-------------------------------------------
+
+ENTITLEMENT: 90 days (approximately 13 weeks)
+SALARY: 100% paid
+
+ELIGIBILITY:
+- Available after completing probation period
+- Proof of pregnancy required (doctor's certificate)
+
+USAGE:
+- Can start up to 2 weeks before expected delivery date
+- Remaining days after delivery
+- Can be extended by 15 days (unpaid) if medical complications
+
+PRE-NATAL CARE:
+- 1 hour per week for medical check-ups (during pregnancy)
+- Paid time off (not deducted from maternity leave)
+
+POST-DELIVERY:
+- Must submit birth certificate within 30 days
+- Nursing breaks: 1 hour per day for 6 months (paid)
+
+FLEXIBLE RETURN:
+- Work-from-home option for 2 weeks before delivery
+- Gradual return-to-work schedule (4 hours/day for first week, 6 hours for second week)
+
+MISCARRIAGE/STILL BIRTH:
+- 6 weeks paid leave
+- Compassionate support and counseling
+
+ADOPTION:
+- 30 days paid leave for adopting child under 1 year old
+
+3.6 PATERNITY LEAVE
+-------------------------------------------
+
+ENTITLEMENT: 7 working days
+SALARY: 100% paid
+
+ELIGIBILITY:
+- Must complete probation period
+- Must be taken within 2 months of child's birth
+
+DOCUMENTATION:
+- Birth certificate or hospital discharge summary
+
+3.7 BEREAVEMENT LEAVE (MOURNING LEAVE)
+-------------------------------------------
+
+IMMEDIATE FAMILY: 5 working days (paid)
+- Parents (father, mother)
+- Spouse
+- Children
+- Siblings
+
+EXTENDED FAMILY: 3 working days (paid)
+- Grandparents
+- In-laws (father-in-law, mother-in-law)
+- Spouse's siblings
+
+DISTANT RELATIVES: 1 day (paid)
+- Uncles, aunts, cousins
+
+DOCUMENTATION:
+- Death certificate (if available)
+- Cremation/burial proof
+- Not mandatory for immediate family (trust-based)
+
+TRAVEL TIME:
+- Additional 2 days (unpaid) if funeral is outside Kathmandu valley
+
+3.8 MARRIAGE LEAVE
+-------------------------------------------
+
+ENTITLEMENT: 5 working days (paid)
+
+ELIGIBILITY:
+- Own marriage only (once in employment)
+- Must provide 1 month notice to HR
+
+DOCUMENTATION:
+- Marriage certificate or invitation card
+- Submit after marriage
+
+HONEYMOON LEAVE:
+- Can club with annual leave for extended honeymoon
+
+CLOSE RELATIVE'S MARRIAGE:
+- Sibling's marriage: 3 days leave
+- Can use casual leave or annual leave
+
+3.9 SABBATICAL LEAVE
+-------------------------------------------
+
+ENTITLEMENT: Up to 3 months (unpaid)
+
+ELIGIBILITY:
+- Completed 5+ years of service
+- Good performance record
+- Frequency: Once every 5 years
+
+PURPOSE:
+- Personal development
+- Extended travel
+- Study or research
+- Family care
+- Volunteer work
+- Mental health break
+
+APPLICATION PROCESS:
+1. Submit request 3 months in advance
+2. Manager recommendation
+3. CTO/CEO approval required
+4. Transition plan for work handover
+
+CONDITIONS:
+- Health insurance continues (employee pays premium)
+- Provident fund contribution paused
+- No salary during sabbatical
+- Position may not be guaranteed (similar role offered)
+- Must sign return-to-work agreement
+
+3.10 COMPENSATORY OFF (COMP-OFF)
+-------------------------------------------
+
+ELIGIBILITY: Working on weekends or holidays (with prior approval)
+
+CALCULATION:
+- Weekend work (8+ hours): 1 day comp-off
+- Holiday work: 1 day comp-off + 1x salary bonus
+- Night shift (10 PM - 6 AM): 0.5 comp-off
+
+USAGE:
+- Must be used within 30 days of earning
+- Cannot be encashed
+- Manager approval required
+
+APPROVAL:
+- Weekend work must be pre-approved by manager
+- Emergency work: Retrospective approval within 48 hours
+
+3.11 STUDY LEAVE
+-------------------------------------------
+
+ENTITLEMENT: Up to 10 days per year (paid)
+
+PURPOSE:
+- Attending training programs
+- Certification exams (AWS, Azure, PMP, etc.)
+- Conferences
+- Workshops
+
+ELIGIBILITY:
+- Manager approval
+- Must be work-related
+- Company-sponsored learning
+
+CONDITIONS:
+- Must share knowledge with team after training
+- Certificate of completion required
+
+3.12 UNPAID LEAVE
+-------------------------------------------
+
+GRANTED IN CASES:
+- All paid leave exhausted
+- Extended travel (personal reasons)
+- Family emergencies
+- Extended illness (beyond sick leave)
+
+MAXIMUM: 30 days per year (discretionary)
+
+APPLICATION:
+- Submit request with justification
+- Manager + HR approval required
+- At least 2 weeks notice (except emergencies)
+
+IMPACT:
+- Salary deducted for unpaid days
+- Provident fund contribution affected
+- No accrual of leave during unpaid period
+
+===========================================
+
+4. LEAVE APPLICATION PROCESS
+===========================================
+
+4.1 ONLINE PORTAL
+-------------------------------------------
+
+SYSTEM: HR Portal (hr.leapfrogtechnology.com)
+
+STEPS:
+1. Login with employee ID and password
+2. Navigate to "Leave Application"
+3. Select leave type
+4. Select date range (from date - to date)
+5. Enter number of days
+6. Enter reason for leave
+7. Upload supporting documents (if required)
+8. Submit application
+
+NOTIFICATION:
+- Manager receives email notification
+- Employee receives email confirmation upon submission
+- Status: Pending / Approved / Rejected
+
+4.2 APPROVAL WORKFLOW
+-------------------------------------------
+
+REPORTING MANAGER:
+- First level approval
+- Approves/rejects within 24 hours
+- Can add comments
+
+DEPARTMENT HEAD (for leaves > 10 days):
+- Second level approval
+- Reviews impact on department operations
+
+HR DEPARTMENT:
+- Final verification
+- Checks leave balance
+- Updates leave records
+
+CEO APPROVAL (for leaves > 15 days or sabbatical):
+- Required for extended leaves
+
+4.3 APPLICATION TIMELINES
+-------------------------------------------
+
+ADVANCE NOTICE REQUIRED:
+
+Annual Leave:
+- 1-2 days: No advance notice (inform same day)
+- 3-5 days: 5 working days advance
+- 6-10 days: 10 working days advance
+- 11-15 days: 15 working days advance
+- 15+ days: 30 working days advance + CEO approval
+
+Sick Leave:
+- No advance notice (inform by 10 AM same day)
+- Medical certificate for 3+ days
+
+Casual Leave:
+- Same day intimation (by 10 AM)
+
+Maternity Leave:
+- 1 month advance notice
+- Doctor's certificate required
+
+Paternity Leave:
+- 1 week advance notice (or immediate upon birth)
+
+Sabbatical Leave:
+- 3 months advance notice
+
+4.4 EMERGENCY LEAVE
+-------------------------------------------
+
+SITUATIONS:
+- Medical emergency (self or family)
+- Death in family
+- Natural disasters
+- Accidents
+
+PROCESS:
+- Inform manager immediately (phone call, WhatsApp, SMS)
+- Apply in portal within 24 hours (or as soon as possible)
+- Submit supporting documents upon return
+
+APPROVAL:
+- Retrospective approval granted for genuine emergencies
+- HR may verify with manager
+
+===========================================
+
+5. LEAVE APPROVAL GUIDELINES
+===========================================
+
+5.1 MANAGER CONSIDERATIONS
+-------------------------------------------
+
+FACTORS TO CONSIDER:
+- Team workload and project deadlines
+- Number of team members already on leave
+- Critical meetings or events
+- Client commitments
+- Employee's leave balance
+
+APPROVAL PRINCIPLES:
+- First-come-first-served for peak seasons (Dashain, Tihar)
+- Fairness across team members
+- Business continuity
+- Employee well-being
+
+REJECTION REASONS:
+- Insufficient notice
+- Critical project deadline
+- Too many team members on leave
+- Negative leave balance
+- Pattern of frequent absences
+
+COMMUNICATION:
+- If rejecting, suggest alternative dates
+- Explain reason for rejection
+- Offer solution (e.g., partial leave, work-from-home)
+
+5.2 PEAK SEASON LEAVE (DASHAIN, TIHAR)
+-------------------------------------------
+
+PLANNING:
+- HR announces Dashain leave planning by August
+- Employees submit preferred dates by September 15
+- Managers coordinate team rotations
+
+POLICY:
+- Ensure 50% team availability during festivals
+- Rotate leave preferences (priority to employees who worked previous year)
+- Senior members may need to work to support junior staff
+
+5.3 LEAVE RESTRICTION PERIODS
+-------------------------------------------
+
+PROJECT DEADLINES:
+- Leave may be restricted 2 weeks before major releases
+- Communicated by PM at start of project
+
+YEAR-END:
+- December 20-31: Limited leave approvals
+- Necessary for annual closing activities
+
+CLIENT VISITS:
+- Leave restricted during critical client meetings/audits
+
+===========================================
+
+6. ATTENDANCE TRACKING
+===========================================
+
+6.1 BIOMETRIC SYSTEM
+-------------------------------------------
+
+LOCATION: Main entrance (all offices)
+
+FEATURES:
+- Fingerprint recognition
+- Face recognition (backup)
+- Real-time attendance tracking
+- Integration with HR portal
+
+REPORTS GENERATED:
+- Daily attendance
+- Monthly summary
+- Late arrival report
+- Early departure report
+- Missing punch report
+
+ACCESS:
+- Employees: View own attendance
+- Managers: View team attendance
+- HR: View all employees
+
+6.2 LEAVE BALANCE TRACKING
+-------------------------------------------
+
+PORTAL ACCESS: hr.leapfrogtechnology.com
+
+VIEW:
+- Current leave balance (Annual, Sick, Casual)
+- Leave taken (YTD)
+- Leave pending approval
+- Leave history
+
+NOTIFICATIONS:
+- Monthly leave balance email (1st of every month)
+- Low balance alert (< 3 days remaining)
+- Leave expiry reminder (December)
+
+6.3 MONTHLY ATTENDANCE REPORT
+-------------------------------------------
+
+GENERATED BY: HR Department (5th of every month)
+
+INCLUDES:
+- Total working days
+- Days present
+- Days absent (with breakdown by leave type)
+- Late arrivals
+- Early departures
+- Overtime hours
+- Comp-off balance
+
+DISTRIBUTION:
+- Employee (self-service portal)
+- Manager (team report)
+- Payroll team (for salary processing)
+
+===========================================
+
+7. POLICY VIOLATIONS AND CONSEQUENCES
+===========================================
+
+7.1 ATTENDANCE VIOLATIONS
+-------------------------------------------
+
+FREQUENT LATE ARRIVALS (5+ times per month):
+- First instance: Verbal warning
+- Second instance: Written warning
+- Third instance: Salary deduction (1 day)
+- Continued violation: Performance review, possible termination
+
+UNAUTHORIZED ABSENCE:
+- 1 day: Written warning + leave deduction
+- 2 days: Final written warning + 2 days leave deduction + salary hold
+- 3+ days: Termination for job abandonment
+
+BUDDY PUNCHING (punching for another employee):
+- Both employees: Immediate termination
+- Security breach, zero tolerance
+
+FALSE MEDICAL CERTIFICATES:
+- Immediate termination for gross misconduct
+- Legal action may be pursued
+
+7.2 LEAVE ABUSE
+-------------------------------------------
+
+PATTERN OF ABUSE:
+- Consistently taking leave on Mondays/Fridays
+- Taking leave immediately after joining (within 3 months)
+- Leave on important meetings/deadlines
+
+CONSEQUENCES:
+- Counseling by manager and HR
+- Performance review impact
+- Future leave requests scrutinized
+- Possible denial of promotions/bonuses
+
+7.3 EXCEEDING LEAVE BALANCE
+-------------------------------------------
+
+NEGATIVE LEAVE BALANCE:
+- Salary deduction for days taken beyond balance
+- Calculation: (Basic salary / 30) × Days exceeded
+- Future leave applications may be denied
+
+REPEATED NEGATIVE BALANCE:
+- Performance review
+- Corrective action plan
+- Counseling
+
+===========================================
+
+8. SPECIAL PROVISIONS
+===========================================
+
+8.1 WORK FROM HOME (WFH) DURING LEAVE
+-------------------------------------------
+
+PARTIAL SICK LEAVE:
+- If employee can work from home during illness (non-critical)
+- Can mark half-day sick leave
+- Must work minimum 4 hours
+
+PERSONAL EMERGENCY:
+- If need to be at home but can work remotely
+- Mark WFH instead of leave
+- Must complete 8 hours work
+
+8.2 DISASTER / EMERGENCY SITUATIONS
+-------------------------------------------
+
+NATURAL DISASTERS (earthquake, floods, strikes):
+- Office closure announced by management
+- Not counted as leave
+- Work-from-home if possible
+
+PANDEMIC (COVID-19 type situations):
+- Special WFH policy activated
+- Leave policies may be adjusted
+- Sick leave for COVID-19 not counted in annual quota
+
+CIVIL UNREST / STRIKES:
+- If unable to reach office due to bandh/strike
+- Mark WFH or emergency leave
+- Not deducted if office-wide issue
+
+8.3 EMPLOYEE ASSISTANCE
+-------------------------------------------
+
+EXTENDED ILLNESS:
+- Company may provide additional paid leave (beyond policy)
+- Case-by-case evaluation by CHRO and CEO
+- Medical board certificate required
+
+FAMILY EMERGENCIES:
+- Company may grant additional leave (unpaid)
+- Support and flexibility provided
+
+MENTAL HEALTH DAYS:
+- Employees can use sick leave for mental health
+- No stigma, treated same as physical illness
+- Counseling support available through EAP
+
+===========================================
+
+POLICY REVIEW AND UPDATES
+===========================================
+
+This policy is reviewed annually (December) and updated as needed.
+
+LAST REVIEWED: November 30, 2023
+NEXT REVIEW: December 2024
+
+APPROVED BY:
+Anjali Sharma - Chief Human Resources Officer (CHRO)
+Basanta Raj Dhungana - Chief Executive Officer (CEO)
+
+For questions or clarifications:
+HR Department
+Email: hr@leapfrogtechnology.com
+Phone: +977-1-4444000 ext. 250
+
+---
+Document Classification: Internal Use Only
+All Leapfrog Technology Inc. employees must read and acknowledge this policy
